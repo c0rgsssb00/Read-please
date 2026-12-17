@@ -3,3 +3,4 @@ Minors may interact but i might not friend you| Im offtab alot so please whisper
 
 Online i go by many name, most commonly c0rgsss|0cean|Nazu any of those work 
 
+DO NOT FLIRT WITH ME!!! unless we are very good friends and its very obviously a joke. Im cert happily taken by my girlfriend lilac <3 
